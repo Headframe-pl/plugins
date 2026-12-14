@@ -1,0 +1,18 @@
+{
+  "name": "tothecent-llm-spend",
+  "displayName": "ToTheCent LLM Spend",
+  "version": "1.0.0",
+  "description": "AI spend per request, checked against your invoice, with fixes ready to ship. Shows where your LLM API money went this month by provider, model and feature, how much of it ties out to the provider invoice, which calls you overpay for, and the exact config change for each fix. Read-only, aggregates only, no prompt or response content. Every number is labelled estimated or reconciled.",
+  "author": {
+    "name": "ToTheCent",
+    "email": "contact@tothecent.ai"
+  },
+  "homepage": "https://tothecent.ai",
+  "keywords": [
+    "FinOps",
+    "LLM costs",
+    "AI spend",
+    "invoice reconciliation",
+    "cost optimization"
+  ]
+}

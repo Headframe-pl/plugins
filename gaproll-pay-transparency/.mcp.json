@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gaproll-pay-transparency": {
+      "type": "http",
+      "url": "https://api.gaproll.eu/mcp/v1/"
+    }
+  }
+}

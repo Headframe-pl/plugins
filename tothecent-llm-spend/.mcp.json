@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tothecent-llm-spend": {
+      "type": "http",
+      "url": "https://api.tothecent.ai/mcp/connector/"
+    }
+  }
+}

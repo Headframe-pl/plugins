@@ -1,0 +1,21 @@
+{
+  "name": "headframe",
+  "owner": {
+    "name": "Headframe",
+    "email": "kontakt@headframe.pl"
+  },
+  "plugins": [
+    {
+      "name": "gaproll-pay-transparency",
+      "source": "./gaproll-pay-transparency",
+      "description": "Tells a Polish employer which EU pay-transparency duties apply at its headcount, when the first pay-gap report is due, how exposed it is today and what to fix first. Public tools, no account, no employee data.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "tothecent-llm-spend",
+      "source": "./tothecent-llm-spend",
+      "description": "AI spend per request, checked against your invoice, with fixes ready to ship. Shows where your LLM API money went this month by provider, model and feature, how much of it ties out to the provider invoice, which calls you overpay for, and the exact config change for each fix. Read-only, aggregates only, no prompt or response content. Every number is labelled estimated or reconciled.",
+      "version": "1.0.0"
+    }
+  ]
+}
